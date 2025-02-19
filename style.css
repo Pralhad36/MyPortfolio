@@ -639,6 +639,28 @@ body {
 
 }
 
+#Projectsdetails #projects #project3 {
+    width: 20vw;
+    height: 20vw;
+    /* margin: 0px 40px; */
+    /* background-image: url(./images/netflix2024-06-27\ 125857.png); */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    /* transform: rotateY(0deg); */
+
+}
+
+#home4 #projects #project3 img {
+    object-fit: auto;
+    object-position: center;
+    width: 30vw;
+    height: 20vw;
+
+}
+
 #home4 #projects #project1 img {
     object-fit: auto;
     object-position: center;
@@ -690,6 +712,23 @@ body {
 
 }
 
+#projects #project3 #projectoverlay3 {
+    width: 100%;
+    height: 0%;
+    top: -15%;
+    background-color: rgba(0, 0, 0, 0.712);
+    position: absolute;
+    transition: all ease-in-out 0.7s;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 35px;
+    justify-content: space-evenly;
+    border-bottom: 10px solid #178989;
+    border-radius: 20px;
+
+
+}
+
 #projects #project2 #projectoverlay2 {
     width: 100%;
     height: 0%;
@@ -706,6 +745,10 @@ body {
 }
 
 #projects #project1:hover #projectoverlay1 {
+    height: 116%;
+}
+
+#projects #project3:hover #projectoverlay3 {
     height: 116%;
 }
 
@@ -1568,6 +1611,7 @@ body {
         border-radius: 20px;
         overflow: hidden;
         transform: rotateY(20deg);
+
 
     }
 
