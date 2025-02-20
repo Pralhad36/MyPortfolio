@@ -958,7 +958,7 @@ body {
 #frontend .icons1 img {
     height: 8vw;
     transition: all ease 0.4s;
-    background-color: #888888b4;
+    background-color: white;
     border-radius: 50%;
     margin: 0vw 1vw;
 }
@@ -1204,7 +1204,7 @@ body {
 }
 
 #Testing .icons2 img {
-    width: 130px;
+    width: 140px;
     ;
     transition: all ease 0.4s;
     margin-left: 30px;
@@ -1258,7 +1258,7 @@ body {
     font-size: 2.2vh;
 }
 
-@media (max-width:600px) {
+@media (max-width:1080px) {
 
     .scroll-animation {
         animation: none !important;
@@ -1295,7 +1295,7 @@ body {
     #nav #logo img {
         width: 10vw;
         padding: 0px 1px;
-        display: none;
+        display: block;
 
     }
 
@@ -1305,14 +1305,14 @@ body {
     }
 
     #nav a {
-        font-size: 2.2vw;
+        font-size: 2vw;
         ;
     }
 
     #nav #resume {
-        width: 60px;
-        height: 30px;
-        font-size: 2.2vw;
+        width: 250px;
+        height: 100px;
+        font-size: 20px;
         background: #008080;
         box-shadow: 00px 20px 100px 10px #008080da;
 
@@ -1320,19 +1320,17 @@ body {
 
 
     #home {
-        width: 88vw;
-        height: 170vw;
+        width: 100%;
+        height: 100%;
         display: flex;
+        /* flex-direction: column; */
         justify-content: space-between;
-        /* flex-wrap: wrap; */
-        position: relative;
-        /* background-image: url(./images/laurin-steffens-oNiZKx-BsBQ-unsplash.jpg); */
-        background-position: center;
-        background-size: cover;
+
+        /* position: relative; */
+
         color: white;
         font-family: moranga;
-        margin: 10px 20px;
-        /* background-color: #888888; */
+        margin: 5px 10px;
 
 
 
@@ -1342,23 +1340,23 @@ body {
 
 
     #homeLeft {
-        width: 90%;
-        gap: 0.5vh;
-        padding: 0px 4px;
+        width: 100vw;
+        height: 180vw;
+        /* gap: 0.5vh; */
+        /* padding: 0px 20px; */
         margin: 0px;
         padding-top: 0px;
-        /* background-color: #178989; */
     }
 
-    */ #homeLeft h3 {
-        font-size: 7vw;
+    #homeLeft h3 {
+        font-size: 120px;
         color: white;
 
 
     }
 
     #homeLeft h4 {
-        font-size: 5vw;
+        font-size: 80px;
         color: white;
     }
 
@@ -1375,7 +1373,7 @@ body {
         align-items: center;
         justify-content: center;
         width: 0%;
-        height: 70vh;
+        /* height: 70vh; */
 
 
     }
@@ -1394,7 +1392,7 @@ body {
         width: 40vw;
         position: absolute;
         right: -0%;
-        top: 20%;
+        top: 10%;
         border-radius: 50%;
 
 
@@ -1417,20 +1415,10 @@ body {
     }
 
 
-    #homeLeft h1::before {
-        display: none;
-        content: 'pralhad narkar';
-        color: transparent;
-        position: absolute;
-        left: -5px;
-        top: -5px;
-        -webkit-text-stroke-width: 1px;
-        /* -webkit-text-stroke-color: white; */
-        -webkit-text-stroke-color: white;
-    }
+
 
     #homeLeft h2 {
-        font-size: 40px;
+        font-size: 80px;
         color: white;
 
     }
@@ -1440,21 +1428,15 @@ body {
     }
 
 
-    #homeLeft p {
-        font-size: 17px;
-        line-height: 25px;
-        letter-spacing: 1px;
-        color: white;
 
-    }
 
     #moreaboutme {
-
+        display: none;
         width: 100%;
-        height: 20vh;
+        height: 100vw;
         font-family: moranga;
         font-size: 6vw;
-        display: flex;
+        /* display: flex; */
         align-items: center;
         justify-content: center;
         color: antiquewhite;
@@ -1462,6 +1444,7 @@ body {
         padding: 3vw 20vw;
         text-align: center;
         background-color: gray;
+        /* animation: none; */
 
     }
 
@@ -1469,32 +1452,33 @@ body {
 
     #aboutMe {
         width: 100%;
-        height: 50vh;
+        height: 180vh;
         display: block;
         align-items: center;
         justify-content: center;
         flex-direction: column;
-        padding: 2vw 8vw;
+        padding: 2vw 10vw;
+        animation: none;
 
     }
 
-    /* #aboutMe h2 {
+    #aboutMe h2 {
         font-family: moranga;
-        font-size: 10vw;
+        font-size: 9vw;
         color: antiquewhite;
-        text-align: center;
-        line-height: 50px;
-    } */
+        /* text-align: center; */
+        line-height: 150px;
+    }
 
     #aboutMe h2 span {
         text-decoration: underline;
     }
 
     #home2 {
-        height: 80vh;
-        margin-bottom: 0vh;
+        height: 85vh;
         /* gap: 0%; */
         /* background-color:#178989; */
+
 
     }
 
@@ -1509,6 +1493,169 @@ body {
         /* transition: all ease 0.2s; */
 
     }
+
+
+    #home3 h1 {
+
+        color: white;
+        font-size: 8vw;
+        margin-right: 0vw;
+        margin-bottom: 4vw;
+        mix-blend-mode: difference;
+        font-family: moranga;
+
+    }
+
+    #frontend .icons1 {
+        animation-name: scroll;
+        animation-duration: 5s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        padding-top: 30px;
+        width: 96%;
+
+        /* overflow:hidden; */
+
+    }
+
+    #frontend .icons1 img {
+        height: 18vw;
+        margin: 0vw 0.5vw;
+        background-color: white;
+        margin-top: 8vw;
+
+    }
+
+
+
+
+    /* #frontend-heading {
+    width: 100%;
+    height: 10vw;
+    background-color: #008080;
+
+} */
+
+    #home3 .heading h3 {
+        font-size: 8vw;
+        color: white;
+        padding-bottom: 2vh;
+
+        /* background-color: #008080; */
+    }
+
+    #frontend::-webkit-scrollbar {
+        display: none;
+    }
+
+
+
+
+
+    #backend .icons2 {
+        /* display: inline-block; */
+        animation-name: scroll2;
+        animation-duration: 5s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        animation-direction: reverse;
+        padding-top: 0px;
+
+        /* background-color: #888888; */
+
+
+
+    }
+
+    #backend .icons2 img {
+        height: 18vw;
+        /* transition: all ease 0.4s; */
+
+    }
+
+    #backend .icons2 :hover {
+        scale: 1.2;
+    }
+
+    #backend {
+        width: 90%;
+        white-space: nowrap;
+        overflow-x: auto;
+        height: 25vh;
+        overflow-y: hidden;
+        margin-bottom: 0px;
+        transition: all ease 0.6s;
+        /* background-color: #888888; */
+    }
+
+    #Testing {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 80%;
+        height: 30vh;
+        white-space: nowrap;
+        overflow-x: hidden;
+        /* overflow-y: hidden; */
+        margin-bottom: 20px;
+        position: relative;
+        transition: all ease 0.6s;
+        /* background-color: #008080; */
+
+    }
+
+    #Testing .icons2 {
+        /* display: inline-block; */
+        animation-name: scroll;
+        animation-duration: 5s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        padding-top: 30px;
+        justify-items: center;
+        display: flex;
+        /* align-items: center; */
+        /* position: relative; */
+        width: 96%;
+
+
+
+
+        /* background-color: #888888; */
+
+
+
+    }
+
+    #Testing .icons2 img {
+        width: 18vw;
+        ;
+        transition: all ease 0.4s;
+        margin-left: 30px;
+        border-radius: 60%;
+
+    }
+
+    #home3 {
+        width: 100%;
+        height: 130vh;
+        padding-bottom: 0vw;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        font-family: gilroy;
+
+
+        /* background-image: url(./images/nasa-jlV2k_Fx0fc-unsplash.jpg); */
+
+
+    }
+
+    /* #Testing .icons2 :hover {
+    scale: 1.2;
+} */
+
 
 
 
@@ -1559,13 +1706,14 @@ body {
 
     #home4 {
         width: 100%;
-        height: 70vh;
+        height: 100vh;
         display: flex;
-        justify-content: center;
+        /* justify-content: center; */
         flex-direction: column;
         align-items: center;
         position: relative;
         font-family: gilroy;
+        /* background-color: #008080; */
 
 
     }
@@ -1573,7 +1721,7 @@ body {
     #Projectsdetails {
         display: flex;
         width: 100%;
-        height: 60vh;
+        height: 100vh;
         align-items: center;
         flex-direction: column;
         justify-content: center;
@@ -1604,7 +1752,7 @@ body {
         color: white;
         font-weight: 100;
         border-bottom: 2px solid white;
-
+        display: none;
     }
 
     #Projectsdetails h3 {
@@ -1616,35 +1764,35 @@ body {
 
     #Projectsdetails #projects {
         width: 100%;
-        height: 50vh;
+        height: 100vh;
         display: flex;
+        flex-direction: column;
         align-items: center;
-        justify-content: center;
-        gap: 4vw;
+        justify-content: space-evenly;
+        gap: 8vw;
         /* position: absolute; */
         /* top: 40% */
-        /* background-color: #178989; */
+        /* background-color: blueviolet; */
         perspective: 300px;
     }
 
     #Projectsdetails #projects #project1 {
-        width: 40vw;
+        width: 80%;
         height: 45vw;
-        /* margin: 0px 40px; */
         background-image: url(./images/Plexigo.png);
         background-size: cover;
         background-position: center;
         position: relative;
         border-radius: 20px;
         overflow: hidden;
-        transform: rotateY(20deg);
+        transform: none;
 
 
     }
 
 
     #Projectsdetails #projects #project2 {
-        width: 40vw;
+        width: 80%;
         height: 45vw;
         /* margin: 0px 40px; */
         background-image: url(./images/Foodo.png);
@@ -1653,10 +1801,37 @@ body {
         position: relative;
         border-radius: 20px;
         overflow: hidden;
-        transform: rotateY(-20deg);
+        transform: none;
 
 
+    }
 
+    #Projectsdetails #projects #project2 img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #Projectsdetails #projects #project1 img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #Projectsdetails #projects #project3 img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #Projectsdetails #projects #project3 {
+        width: 80%;
+        height: 45vw;
+        /* margin: 0px 40px; */
+        /* background-image: url(./images/netflix2024-06-27\ 125857.png); */
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        transform: none;
 
     }
 
@@ -1727,72 +1902,14 @@ body {
 
 
 
-    #frontend .icons1 img {
-        height: 15vw;
-        margin: 0vw 0.5vw;
-        background-color: #888888b4;
-
-    }
 
 
 
-
-    #frontend-heading {
-        width: 30%;
-        height: 2vw;
-
-    }
-
-    #home3 .heading h3 {
-        font-size: 2vw;
-        color: white;
-    }
-
-
-    #frontend .icons1 :hover {
+    /* #frontend .icons1 :hover {
         scale: 1.2;
-    }
-
-    #frontend::-webkit-scrollbar {
-        display: none;
-    }
+    } */
 
 
-
-
-
-    #backend .icons2 {
-        /* display: inline-block; */
-        animation-name: scroll2;
-        animation-duration: 20s;
-        animation-timing-function: linear;
-        animation-iteration-count: infinite;
-        animation-direction: reverse;
-        padding-top: 10px;
-        /* background-color: #888888; */
-
-
-
-    }
-
-    #backend .icons2 img {
-        height: 80px;
-        transition: all ease 0.4s
-    }
-
-    #backend .icons2 :hover {
-        scale: 1.2;
-    }
-
-    #backend {
-        width: 90%;
-        white-space: nowrap;
-        overflow-x: auto;
-        overflow-y: hidden;
-        margin-bottom: 20px;
-        transition: all ease 0.6s;
-        /* background-color: #888888; */
-    }
 
     #home5 {
         width: 100%;
@@ -1818,7 +1935,7 @@ body {
         justify-content: center;
         /* padding: 0px 2px; */
         width: 100%;
-        height: 15vw;
+        height: 30vw;
         overflow: hidden;
         /* font-weight: lighter; */
 
@@ -1841,13 +1958,13 @@ body {
         align-items: center;
         justify-content: center;
         width: 100%;
-        padding: 10px 10px;
-        height: 25vw;
+        padding: 10px 20px;
+        height: 35vw;
 
     }
 
     #exp h2 {
-        font-size: 5vw;
+        font-size: 6vw;
         font-family: gilroy;
         text-align: center;
         /* color: rgba(0, 0, 0, 0.664); */
@@ -1855,20 +1972,27 @@ body {
     }
 
     #Responsibility ul {
-        font-size: 5vw;
+        font-size: 6vw;
+        line-height: 60px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
         font-family: gilroy;
         /* color: rgba(0, 0, 0, 0.664); */
         color: white;
+        height: 100%;
+        /* background-color: #9701DF; */
+
 
     }
+
+
 
     #exp_Detail {
         display: flex;
         flex-direction: column-reverse;
         width: 100%;
-        height: 250vh;
-        align-items: flex-end;
-        justify-content: flex-end;
+        height: 280vh;
         /* background-color:cadetblue; */
         /* border-top-right-radius: 20px; */
 
@@ -1876,13 +2000,14 @@ body {
 
     #exp_Detail #Responsibility {
         width: 90vw;
-        height: 180vw;
+        height: 220vw;
         /* margin: 10px; */
         padding: 2vw 2vw;
         line-height: 30px;
         align-self: center;
         /* font-family: sans-serif; */
         /* box-shadow: 1px 1px 8px 1px #888888; */
+        /* background-color: #178989 */
         ;
     }
 
@@ -1906,13 +2031,52 @@ body {
         gap: 10px;
     }
 
+    #contact {
+        width: 100%;
+        height: 100vh;
+        color: white;
+        padding: 1.2vw 6vw;
+        text-align: center;
+        line-height: 15vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
 
+    }
 
+    #contact h2 {
+        font-family: moranga;
+        font-size: 10vw;
+        line-height: 15vw;
+    }
 
+    #contact h2 a {
+        color: #9701DF;
 
+    }
 
+    .whatsappDiv {
+        font-size: 5vw;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
 
+    .whatsappDiv img {
+        width: 20vw;
+        height: 20vw;
+    }
 
+    #contact h3 {
+        font-family: moranga;
+        font-size: 3vh;
+    }
+
+    #contact h4 {
+        font-family: moranga;
+        font-size: 2.2vh;
+    }
 }
 
 

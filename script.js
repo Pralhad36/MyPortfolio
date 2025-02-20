@@ -1,10 +1,10 @@
-document.addEventListener(
-  "contextmenu",
-  function (e) {
-    e.preventDefault();
-  },
-  false
-);
+// document.addEventListener(
+//   "contextmenu",
+//   function (e) {
+//     e.preventDefault();
+//   },
+//   false
+// );
 const navItems = document.querySelectorAll(".navmenu a");
 
 function changeColor(index) {
@@ -13,6 +13,10 @@ function changeColor(index) {
   });
   navItems[index].classList.add("active");
 }
+
+
+
+
 
 function revealToSpan() {
   document.querySelectorAll(".reveal").forEach(function (elem) {
@@ -41,8 +45,6 @@ document.querySelector("body").addEventListener("mousemove", function (dets) {
     top: dets.y,
   });
 });
-
-
 
 // document.querySelector('#home2').addEventListener("mouseenter",function(){
 //     gsap.to("#cursor",{
@@ -217,6 +219,8 @@ gsap.from("#eduImageContainer .eduImage img", {
   },
 });
 
+
+
 gsap.from("#home2 h1", {
   y: 150,
   duration: 0.2,
@@ -257,6 +261,21 @@ gsap.from("#moreaboutme", {
     end: "top 10%",
   },
 });
+
+// @media (max-width:1080){
+//   gsap.from("#moreaboutme", {
+//     opacity: 0,
+//     duration: 0.5,
+//     scrollTrigger: {
+//       trigger: "#moreaboutme",
+//       scroller: "#main",
+//       scrub: 1,
+//       markers: false,
+//       start: "top 10%",
+//       end: "top 10%",
+//     },
+//   });
+// }
 
 // home3 animation
 gsap.from("#home3 h1", {
