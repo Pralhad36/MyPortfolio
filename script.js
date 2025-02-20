@@ -42,6 +42,8 @@ document.querySelector("body").addEventListener("mousemove", function (dets) {
   });
 });
 
+
+
 // document.querySelector('#home2').addEventListener("mouseenter",function(){
 //     gsap.to("#cursor",{
 //       backgroundColor:'blue',
